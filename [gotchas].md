@@ -22,8 +22,17 @@ sbt_1     | /docker-entrypoint.sh: Configuration complete; ready for start up
 ```
 
 
-# The Gemfile
+# The src/Gemfile and the src/Gemfile.lock
 
+## The Gemfile should look like this
+```
+source 'https://rubygems.org'
+gem 'kramdown'
+gem 'jekyll'
+gem 'rouge'
+```
+
+## the ffi-1.9.10 Error 
 if you get the ffi-1.9.10 then remove the file 'src/Gemfile.lock' and restart the service.
 
 1. check the logs
