@@ -37,7 +37,7 @@ if you get the ffi-1.9.10 then remove the file 'src/Gemfile.lock' and restart th
 
 1. check the logs
 2. error -> `jekyll    | Bundler::GemNotFound: Could not find ffi-1.9.10 in any of the sources` 
-3. remove src/Gemfile.log
+3. remove src/Gemfile.lock
 3. make down
 4. make up
 
