@@ -1,5 +1,7 @@
 # docker-compose ps
 
+outcome when the service is running OK -> `State = Up `
+
 ```
          Name                       Command               State          Ports       
 -------------------------------------------------------------------------------------
